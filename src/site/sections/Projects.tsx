@@ -43,14 +43,19 @@ const ProjectImage = ({ project }: { project: SiteProject }) => {
 
 export const Projects = () => {
 	const { t } = useTranslation();
-	const [featured, ...rest] = useContent().projects;
+	const projects = useContent().projects;
+	const [featured, ...rest] = projects;
+	const entryNo = (i: number) => String(projects.length - i).padStart(3, '0');
 
 	return (
 		<Section id="projects" eyebrow={t('site.projects.eyebrow')} title={t('site.projects.title')} intro={t('site.projects.intro')}>
 			<Reveal as="article" className="card project-featured">
 				<ProjectImage project={featured} />
 				<div className="project-body">
-					<p className="eyebrow">{t('site.projects.featured')}</p>
+					<p className="log-meta">
+						<span>{t('site.projects.entry')} {entryNo(0)}</span>
+						<span className="stamp">{t('site.projects.featured')}</span>
+					</p>
 					<h3 className="project-title project-title-lg">{featured.name}</h3>
 					<p className="muted">{featured.description}</p>
 					<Tags tags={featured.tags} />
@@ -63,6 +68,9 @@ export const Projects = () => {
 					<Reveal as="article" key={project.name} delay={i * 90} className="card project-card">
 						<ProjectImage project={project} />
 						<div className="project-body">
+							<p className="log-meta">
+								<span>{t('site.projects.entry')} {entryNo(i + 1)}</span>
+							</p>
 							<h3 className="project-title">{project.name}</h3>
 							<p className="muted grow">{project.description}</p>
 							<Tags tags={project.tags} />

@@ -49,7 +49,7 @@ export const Navbar = () => {
 		<header className={`navbar${scrolled || open ? ' is-solid' : ''}`}>
 			<nav className="container navbar-inner">
 				<a href="#top" className="logo">
-					Rui<span>.</span>
+					Rui Simões<span>.</span>
 				</a>
 
 				<ul className="nav-desktop">

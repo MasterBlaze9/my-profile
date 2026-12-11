@@ -16,6 +16,7 @@ export const About = () => {
 							<p key={paragraph}>{paragraph}</p>
 						))}
 					</div>
+					<h3 className="eyebrow interests-title">{t('site.about.offDuty')}</h3>
 					<ul className="interests">
 						{interests.map((item) => (
 							<li key={item.title} className="card interest">

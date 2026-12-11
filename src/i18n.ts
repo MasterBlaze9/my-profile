@@ -6,12 +6,12 @@ const resources = {
 		translation: {
 			site: {
 				nav: { projects: 'Projects', skills: 'Skills', about: 'About', contact: 'Contact', resume: 'Resume', openMenu: 'Open menu', closeMenu: 'Close menu' },
-				hero: { cta: 'See my work' },
-				projects: { eyebrow: 'Selected work', title: 'Projects', intro: 'Things I have built on my own time, from full-stack platforms to a small Java game.', featured: 'Featured project', demo: 'Live demo', code: 'Code', screenshot: '{{name}} screenshot' },
-				skills: { eyebrow: 'Toolbox', title: 'Skills' },
-				about: { eyebrow: 'About me', title: 'A bit about me', journey: 'Journey' },
+				hero: { cta: 'Read the log', log: "Rui's Logbook", entry: 'Log entry', route: 'Route so far', from: 'Departure', to: 'Current port' },
+				projects: { eyebrow: 'Log · 01', title: 'What I built', intro: 'Every project is an entry in the log: what I set out to build, what I used and where it ended up.', featured: 'Latest entry', entry: 'Entry', demo: 'Live demo', code: 'Code', screenshot: '{{name}} screenshot' },
+				skills: { eyebrow: 'Log · 02', title: 'On board' },
+				about: { eyebrow: 'Log · 03', title: 'The captain', journey: 'The route', offDuty: 'Off duty' },
 				contact: {
-					eyebrow: 'Contact', title: "Let's talk", intro: "Have a role, a project or just a question? Send me a message and I'll get back to you.",
+					eyebrow: 'Log · 04', title: 'Send a signal', intro: "Have a role, a project or just a question? Send me a message and I'll get back to you.",
 					name: 'Name', namePlaceholder: 'Your name', email: 'Email', emailPlaceholder: 'you@example.com', message: 'Message', messagePlaceholder: 'What would you like to talk about?',
 					send: 'Send message', sending: 'Sending…', sent: "Thanks! I'll get back to you soon.", failed: 'Something went wrong. Please try again or email me.',
 					errors: { name: 'Please tell me your name.', email: 'Please enter a valid email address.', message: 'Please write a short message.' },
@@ -25,12 +25,12 @@ const resources = {
 		translation: {
 			site: {
 				nav: { projects: 'Projetos', skills: 'Skills', about: 'Sobre mim', contact: 'Contacto', resume: 'CV', openMenu: 'Abrir menu', closeMenu: 'Fechar menu' },
-				hero: { cta: 'Ver projetos' },
-				projects: { eyebrow: 'Trabalho', title: 'Projetos', intro: 'Coisas que construí no meu tempo livre, de plataformas full-stack a um pequeno jogo em Java.', featured: 'Projeto em destaque', demo: 'Ver demo', code: 'Código', screenshot: 'Captura de ecrã de {{name}}' },
-				skills: { eyebrow: 'Ferramentas', title: 'Skills' },
-				about: { eyebrow: 'Sobre mim', title: 'Um pouco sobre mim', journey: 'Percurso' },
+				hero: { cta: 'Ler o diário', log: 'Diário de Bordo do Rui', entry: 'Entrada', route: 'Rota até agora', from: 'Partida', to: 'Porto atual' },
+				projects: { eyebrow: 'Diário · 01', title: 'O que construí', intro: 'Cada projeto é uma entrada no diário: o que quis construir, com o quê e onde chegou.', featured: 'Última entrada', entry: 'Entrada', demo: 'Ver demo', code: 'Código', screenshot: 'Captura de ecrã de {{name}}' },
+				skills: { eyebrow: 'Diário · 02', title: 'A bordo' },
+				about: { eyebrow: 'Diário · 03', title: 'O capitão', journey: 'A rota', offDuty: 'Fora de serviço' },
 				contact: {
-					eyebrow: 'Contacto', title: 'Vamos falar', intro: 'Tens uma vaga, um projeto ou só uma pergunta? Envia-me uma mensagem e eu respondo.',
+					eyebrow: 'Diário · 04', title: 'Envia um sinal', intro: 'Tens uma vaga, um projeto ou só uma pergunta? Envia-me uma mensagem e eu respondo.',
 					name: 'Nome', namePlaceholder: 'O teu nome', email: 'Email', emailPlaceholder: 'tu@exemplo.com', message: 'Mensagem', messagePlaceholder: 'Sobre o que queres falar?',
 					send: 'Enviar mensagem', sending: 'A enviar…', sent: 'Obrigado! Respondo em breve.', failed: 'Algo correu mal. Tenta outra vez ou envia-me um email.',
 					errors: { name: 'Diz-me o teu nome.', email: 'Introduz um email válido.', message: 'Escreve uma mensagem curta.' },
