@@ -1,5 +1,4 @@
 import React, { useEffect, useState } from 'react';
-import { Link } from 'react-router-dom';
 import { close,  menu } from '../assets';
 import { navLinks } from '../constants';
 import { styles } from '../styles';
@@ -53,10 +52,11 @@ const Navbar = () => {
         className={`${styles.paddingX} w-full flex items-center py-3 fixed top-0 z-20 bg-primary`}
       >
         <div className="flex items-center justify-between w-full mx-auto max-w-7xl">
-          <Link
-            to="/"
+          <a
+            href="#"
             className="flex items-center gap-2"
-            onClick={() => {
+            onClick={(e) => {
+              e.preventDefault();
               setActive('');
               window.scrollTo(0, 0);
             }}
@@ -66,7 +66,7 @@ const Navbar = () => {
               Rui&nbsp;
               <span className="hidden sm:block">Simões</span>
             </p>
-          </Link>
+          </a>
           {renderNavLinks(false)}
           <div className="flex items-center justify-end flex-1 sm:hidden">
             <img

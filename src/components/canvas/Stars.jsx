@@ -33,16 +33,15 @@ const Stars = () => {
   );
 };
 
+// The wrapper div with the stars-canvas-container class comes from canvas/index.js.
 const StarsCanvas = () => (
-  <div className="stars-canvas-container">
-    <Canvas camera={{ position: [0, 0, 1] }}>
-      <Suspense fallback={null}>
-        <Stars />
-      </Suspense>
+  <Canvas camera={{ position: [0, 0, 1] }}>
+    <Suspense fallback={null}>
+      <Stars />
+    </Suspense>
 
-      <Preload all />
-    </Canvas>
-  </div>
+    <Preload all />
+  </Canvas>
 );
 
 export default StarsCanvas;
