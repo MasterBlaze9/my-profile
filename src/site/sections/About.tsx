@@ -1,21 +1,45 @@
+import { ArrowUpRight, Mic } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
+import { links } from '../../data/siteContent';
 import { Reveal } from '../ui/Reveal';
 import { Section } from '../ui/Section';
 import { useContent } from '../useContent';
 
 export const About = () => {
 	const { t } = useTranslation();
-	const { about, interests, timeline } = useContent();
+	const { about, interests, timeline, name, role } = useContent();
 
 	return (
 		<Section id="about" eyebrow={t('site.about.eyebrow')} title={t('site.about.title')}>
 			<div className="about-grid">
 				<Reveal>
+					<div className="crew-card">
+						<img src={links.photo} alt={t('site.about.photoAlt')} className="crew-photo" width={160} height={160} loading="lazy" />
+						<dl className="crew-data">
+							<p className="log-meta">
+								<span>{t('site.about.crew')}</span>
+							</p>
+							<p className="crew-name">{name}</p>
+							<p className="muted">{role}</p>
+							<div className="crew-rows">
+								<div>
+									<dt>{t('site.about.homePort')}</dt>
+									<dd>Viseu</dd>
+								</div>
+								<div>
+									<dt>{t('site.about.base')}</dt>
+									<dd>Lisboa</dd>
+								</div>
+							</div>
+						</dl>
+					</div>
+
 					<div className="about-text">
 						{about.map((paragraph) => (
 							<p key={paragraph}>{paragraph}</p>
 						))}
 					</div>
+
 					<h3 className="eyebrow interests-title">{t('site.about.offDuty')}</h3>
 					<ul className="interests">
 						{interests.map((item) => (
@@ -25,6 +49,19 @@ export const About = () => {
 							</li>
 						))}
 					</ul>
+
+					<a href={links.podcast} target="_blank" rel="noopener noreferrer" className="card podcast">
+						<span className="podcast-icon" aria-hidden>
+							<Mic size={22} />
+						</span>
+						<span className="podcast-body">
+							<span className="card-title">{t('site.about.podcastTitle')}</span>
+							<span className="muted small">{t('site.about.podcastText')}</span>
+						</span>
+						<span className="podcast-cta">
+							{t('site.about.listen')} <ArrowUpRight size={16} aria-hidden />
+						</span>
+					</a>
 				</Reveal>
 
 				<Reveal delay={120}>

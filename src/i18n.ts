@@ -9,7 +9,7 @@ const resources = {
 				hero: { cta: 'Read the log', log: "Rui's Logbook", entry: 'Log entry', route: 'Route so far', from: 'Departure', to: 'Current port' },
 				projects: { eyebrow: 'Log · 01', title: 'What I built', intro: 'Every project is an entry in the log: what I set out to build, what I used and where it ended up.', featured: 'Latest entry', entry: 'Entry', demo: 'Live demo', code: 'Code', screenshot: '{{name}} screenshot' },
 				skills: { eyebrow: 'Log · 02', title: 'On board' },
-				about: { eyebrow: 'Log · 03', title: 'The captain', journey: 'The route', offDuty: 'Off duty' },
+				about: { eyebrow: 'Log · 03', title: 'The captain', journey: 'The route', offDuty: 'Off duty', crew: 'Crew card', homePort: 'Home port', base: 'Based in', photoAlt: 'Portrait of Rui Simões', podcastTitle: 'Diário de Bordo do Rui', podcastText: 'My podcast, on Spotify. Same name, same spirit as this site.', listen: 'Listen on Spotify' },
 				contact: {
 					eyebrow: 'Log · 04', title: 'Send a signal', intro: "Have a role, a project or just a question? Send me a message and I'll get back to you.",
 					name: 'Name', namePlaceholder: 'Your name', email: 'Email', emailPlaceholder: 'you@example.com', message: 'Message', messagePlaceholder: 'What would you like to talk about?',
@@ -28,7 +28,7 @@ const resources = {
 				hero: { cta: 'Ler o diário', log: 'Diário de Bordo do Rui', entry: 'Entrada', route: 'Rota até agora', from: 'Partida', to: 'Porto atual' },
 				projects: { eyebrow: 'Diário · 01', title: 'O que construí', intro: 'Cada projeto é uma entrada no diário: o que quis construir, com o quê e onde chegou.', featured: 'Última entrada', entry: 'Entrada', demo: 'Ver demo', code: 'Código', screenshot: 'Captura de ecrã de {{name}}' },
 				skills: { eyebrow: 'Diário · 02', title: 'A bordo' },
-				about: { eyebrow: 'Diário · 03', title: 'O capitão', journey: 'A rota', offDuty: 'Fora de serviço' },
+				about: { eyebrow: 'Diário · 03', title: 'O capitão', journey: 'A rota', offDuty: 'Fora de serviço', crew: 'Ficha de tripulante', homePort: 'Porto de origem', base: 'Base', photoAlt: 'Retrato do Rui Simões', podcastTitle: 'Diário de Bordo do Rui', podcastText: 'O meu podcast, no Spotify. O mesmo nome e o mesmo espírito deste site.', listen: 'Ouvir no Spotify' },
 				contact: {
 					eyebrow: 'Diário · 04', title: 'Envia um sinal', intro: 'Tens uma vaga, um projeto ou só uma pergunta? Envia-me uma mensagem e eu respondo.',
 					name: 'Nome', namePlaceholder: 'O teu nome', email: 'Email', emailPlaceholder: 'tu@exemplo.com', message: 'Mensagem', messagePlaceholder: 'Sobre o que queres falar?',

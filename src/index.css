@@ -175,8 +175,19 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 @media (min-width: 1000px) { .about-grid { grid-template-columns: 1.1fr 1fr; } }
 .about-text { display: grid; gap: 20px; color: var(--muted); font-size: 1.125rem; }
 .interests-title { margin-top: 40px; }
-.interests { margin-top: 16px; display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
-.interest { padding: 18px 20px; display: grid; gap: 4px; }
+.interests { margin-top: 16px; display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 14px; }
+.crew-card { display: flex; flex-wrap: wrap; align-items: center; gap: 24px; margin-bottom: 36px; padding: 20px; border: 1px solid var(--text); background: var(--surface); box-shadow: 5px 5px 0 var(--text); transform: rotate(-0.8deg); }
+.crew-photo { width: 132px; height: 132px; border-radius: 50%; border: 2px solid var(--text); outline: 2px dashed var(--accent); outline-offset: 5px; background: var(--surface-2); }
+.crew-data { flex: 1; min-width: 200px; display: grid; gap: 2px; }
+.crew-name { margin-top: 8px; font-family: var(--font-display); font-weight: 700; font-size: 1.6rem; line-height: 1.1; }
+.crew-rows { margin-top: 12px; display: flex; gap: 28px; }
+.crew-rows dt { font-family: var(--font-mono); font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.12em; color: var(--muted); }
+.crew-rows dd { font-weight: 600; }
+.podcast { margin-top: 14px; display: flex; flex-wrap: wrap; align-items: center; gap: 16px; padding: 18px 20px; border-color: var(--text); }
+.podcast-icon { display: inline-flex; align-items: center; justify-content: center; width: 48px; height: 48px; border-radius: 50%; background: var(--accent); color: #fff; flex-shrink: 0; }
+.podcast-body { flex: 1; min-width: 180px; display: grid; gap: 2px; }
+.podcast-cta { display: inline-flex; align-items: center; gap: 6px; font-family: var(--font-mono); font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--accent); }
+.interest { padding: 18px 20px; display: grid; gap: 6px; align-content: start; }
 .timeline { margin: 24px 0 0 6px; border-left: 2px dashed var(--accent); display: grid; gap: 36px; }
 .timeline li { position: relative; padding-left: 30px; }
 .timeline-dot { position: absolute; left: -7px; top: 6px; width: 13px; height: 13px; border-radius: 50%; background: var(--surface); border: 2px solid var(--text); box-shadow: 0 0 0 4px var(--ink); }

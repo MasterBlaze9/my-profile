@@ -1,5 +1,5 @@
 import emailjs from '@emailjs/browser';
-import { Mail } from 'lucide-react';
+import { Mail, Mic } from 'lucide-react';
 import { useState, type ChangeEvent, type FormEvent, type InputHTMLAttributes, type TextareaHTMLAttributes } from 'react';
 import { useTranslation } from 'react-i18next';
 import { links } from '../../data/siteContent';
@@ -77,6 +77,9 @@ export const Contact = () => {
 					</a>
 					<a href={links.github} target="_blank" rel="noopener noreferrer" className="card contact-link">
 						<GithubIcon /> GitHub
+					</a>
+					<a href={links.podcast} target="_blank" rel="noopener noreferrer" className="card contact-link">
+						<Mic size={20} aria-hidden /> Podcast · Diário de Bordo do Rui
 					</a>
 				</Reveal>
 

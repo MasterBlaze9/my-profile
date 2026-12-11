@@ -7,6 +7,8 @@ export const links = {
 	github: 'https://github.com/MasterBlaze9',
 	linkedin: 'https://www.linkedin.com/in/rui-sim%C3%B5es-0001441b7/',
 	resume: `${base}Resume.pdf`,
+	photo: `${base}rui.webp`,
+	podcast: 'https://open.spotify.com/show/5qrJIU6xOkt6yhxnkNLQi7',
 };
 
 const projectMeta = {
@@ -88,7 +90,6 @@ const en: SiteContent = {
 		{ title: 'Running', text: 'Clearing my head one kilometre at a time.' },
 		{ title: 'Books', text: 'Always one on the go.' },
 		{ title: 'Games & anime', text: 'Card games, video games and a good story arc.' },
-		{ title: 'Podcast', text: 'I host “Diário de Bordo do Rui”.' },
 	],
 	timeline: [
 		{ date: '2025', title: 'React Native Developer', place: 'Findmore Solutions', text: 'A React Native app integrated with Microsoft services: Dataverse, authentication and Power Apps.' },
@@ -141,7 +142,6 @@ const pt: SiteContent = {
 		{ title: 'Corrida', text: 'Para arrumar as ideias, um quilómetro de cada vez.' },
 		{ title: 'Livros', text: 'Há sempre um a meio.' },
 		{ title: 'Jogos e anime', text: 'Jogos de cartas, videojogos e um bom arco narrativo.' },
-		{ title: 'Podcast', text: 'Apresento o “Diário de Bordo do Rui”.' },
 	],
 	timeline: [
 		{ date: '2025', title: 'React Native Developer', place: 'Findmore Solutions', text: 'Uma app React Native integrada com serviços Microsoft: Dataverse, autenticação e Power Apps.' },
