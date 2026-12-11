@@ -12,7 +12,7 @@ const lanes = [
 
 export const About = () => {
 	const { t } = useTranslation();
-	const { about, interests, timeline, name, role } = useContent();
+	const { about, interests, timeline, stamps, name, role } = useContent();
 
 	return (
 		<Section id="about" eyebrow={t('site.about.eyebrow')} title={t('site.about.title')}>
@@ -90,13 +90,30 @@ export const About = () => {
 											<p className="timeline-date">{item.date}</p>
 											<p className="timeline-title">{item.title}</p>
 											<p className="muted">{item.place}</p>
-											<p className="muted small timeline-text">{item.text}</p>
+											{item.text && <p className="muted small timeline-text">{item.text}</p>}
 										</li>
 									))}
 							</ol>
 						</div>
 					))}
 				</div>
+			</Reveal>
+
+			<Reveal className="stamps-wrap">
+				<h3 className="eyebrow">{t('site.about.stamps')}</h3>
+				<p className="muted stamps-intro">{t('site.about.stampsIntro')}</p>
+				<ul className="stamps">
+					{stamps.map((stamp) => (
+						<li key={stamp.title} className="stamp-cert">
+							<span className="stamp-label">
+								{t('site.about.certified')}
+								{stamp.year && ` · ${stamp.year}`}
+							</span>
+							<span className="stamp-title">{stamp.title}</span>
+							{stamp.issuer && <span className="stamp-issuer">{stamp.issuer}</span>}
+						</li>
+					))}
+				</ul>
 			</Reveal>
 		</Section>
 	);

@@ -181,6 +181,28 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .lane { padding: 24px; border: 1px solid var(--line-strong); background: var(--surface); }
 .lane-title { display: flex; align-items: center; gap: 10px; font-family: var(--font-mono); font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.14em; font-weight: 500; }
 .lane-work { --lane: var(--accent); }
+.stamps-wrap { margin-top: 72px; }
+.stamps-intro { margin-top: 8px; }
+.stamps { margin-top: 28px; display: flex; flex-wrap: wrap; gap: 28px 32px; align-items: center; }
+.stamp-cert {
+	--stamp: var(--accent);
+	position: relative; display: grid; gap: 4px; justify-items: center; text-align: center;
+	max-width: 230px; padding: 16px 20px;
+	color: var(--stamp); border: 2.5px solid var(--stamp); border-radius: 10px;
+	outline: 1px solid var(--stamp); outline-offset: -7px;
+	background: rgba(255, 255, 255, 0.25);
+	transform: rotate(var(--tilt, -4deg));
+	mix-blend-mode: multiply;
+	transition: transform 0.3s;
+}
+.stamp-cert:hover { transform: rotate(0deg) scale(1.04); }
+.stamp-cert:nth-child(5n + 2) { --stamp: var(--sea); --tilt: 3deg; border-radius: 999px; padding: 22px 26px; }
+.stamp-cert:nth-child(5n + 3) { --stamp: var(--text); --tilt: -2deg; }
+.stamp-cert:nth-child(5n + 4) { --stamp: #7a3e9d; --tilt: 5deg; border-radius: 4px; }
+.stamp-cert:nth-child(5n + 5) { --stamp: var(--sea); --tilt: -6deg; border-radius: 999px; padding: 22px 26px; }
+.stamp-label { font-family: var(--font-mono); font-size: 0.65rem; text-transform: uppercase; letter-spacing: 0.2em; }
+.stamp-title { font-family: var(--font-display); font-weight: 700; font-size: 1.05rem; line-height: 1.2; text-transform: uppercase; letter-spacing: 0.02em; }
+.stamp-issuer { font-family: var(--font-mono); font-size: 0.72rem; letter-spacing: 0.1em; text-transform: uppercase; opacity: 0.85; }
 .lane-study { --lane: var(--sea); }
 .lane-title { color: var(--lane); }
 .lane .timeline { border-left-color: var(--lane); }

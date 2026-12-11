@@ -26,8 +26,8 @@ export const RouteMap = () => {
 				<text x="220" y="68" textAnchor="end" className="route-coord">40.66°N 7.91°W</text>
 				<text x="98" y="236" className="route-label">Lisboa</text>
 				<text x="98" y="252" className="route-coord">38.72°N 9.14°W</text>
-				<text x="186" y="136" className="route-note">2020 · Deloitte</text>
-				<text x="132" y="192" className="route-note">2025 · Findmore</text>
+				<text x="186" y="136" className="route-note">2020–24 · Deloitte</text>
+				<text x="132" y="192" className="route-note">2026 · act digital</text>
 			</svg>
 			<div className="route-foot">
 				<span>{t('site.hero.from')}: Viseu</span>
