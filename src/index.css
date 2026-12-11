@@ -175,7 +175,8 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 @media (min-width: 1000px) { .about-grid { grid-template-columns: 1.1fr 1fr; } }
 .about-text { display: grid; gap: 20px; color: var(--muted); font-size: 1.125rem; }
 .interests-title { margin-top: 40px; }
-.interests { margin-top: 16px; display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 14px; }
+.interests { margin-top: 16px; display: grid; grid-template-columns: 1fr; gap: 14px; }
+@media (min-width: 520px) { .interests { grid-template-columns: repeat(3, 1fr); } }
 .crew-card { display: flex; flex-wrap: wrap; align-items: center; gap: 24px; margin-bottom: 36px; padding: 20px; border: 1px solid var(--text); background: var(--surface); box-shadow: 5px 5px 0 var(--text); transform: rotate(-0.8deg); }
 .crew-photo { width: 132px; height: 132px; border-radius: 50%; border: 2px solid var(--text); outline: 2px dashed var(--accent); outline-offset: 5px; background: var(--surface-2); }
 .crew-data { flex: 1; min-width: 200px; display: grid; gap: 2px; }
