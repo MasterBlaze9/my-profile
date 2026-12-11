@@ -4,153 +4,64 @@ import { initReactI18next } from 'react-i18next';
 const resources = {
 	en: {
 		translation: {
+			site: {
+				nav: { projects: 'Projects', skills: 'Skills', about: 'About', contact: 'Contact', resume: 'Resume', openMenu: 'Open menu', closeMenu: 'Close menu' },
+				hero: { cta: 'See my work' },
+				projects: { eyebrow: 'Selected work', title: 'Projects', intro: 'Things I have built on my own time, from full-stack platforms to a small Java game.', featured: 'Featured project', demo: 'Live demo', code: 'Code', screenshot: '{{name}} screenshot' },
+				skills: { eyebrow: 'Toolbox', title: 'Skills' },
+				about: { eyebrow: 'About me', title: 'A bit about me', journey: 'Journey' },
+				contact: {
+					eyebrow: 'Contact', title: "Let's talk", intro: "Have a role, a project or just a question? Send me a message and I'll get back to you.",
+					name: 'Name', namePlaceholder: 'Your name', email: 'Email', emailPlaceholder: 'you@example.com', message: 'Message', messagePlaceholder: 'What would you like to talk about?',
+					send: 'Send message', sending: 'Sending…', sent: "Thanks! I'll get back to you soon.", failed: 'Something went wrong. Please try again or email me.',
+					errors: { name: 'Please tell me your name.', email: 'Please enter a valid email address.', message: 'Please write a short message.' },
+				},
+				footer: { top: 'Back to top' },
+			},
 			language: 'Language',
-			languages: { en: 'EN', pt: 'PT' },
-			selector: {
-				title: 'Select your system',
-				subtitle: 'Choose a world to explore my journey.',
-				tcg: { title: 'My Deck', description: 'Holographic card game interface.' },
-				gaming: { title: 'Game Library', description: 'Immersive horizontal navigation.' },
-				anime: { title: 'Episode Guide', description: 'A narrative arc with Japanese aesthetics.' },
-				books: { title: 'Literary Index', description: 'Engineering chronicles with editorial design.' },
-			},
-			switchWorld: 'Change world',
-			gaming: {
-				online: 'Online',
-				profile: 'PLAYER PROFILE',
-				loadout: 'Loadout & Skills',
-				primary: 'PRIMARY LOADOUT',
-				secondary: 'SECONDARY LOADOUT',
-				projects: 'Game Library (Projects)',
-				achievements: 'Achievements & Trophies',
-				education: 'Academic degree completed in {{year}} ({{years}} years of grinding).',
-				experience: '{{years}} years of XP as {{role}} at {{company}}.',
-			},
-			anime: {
-				previousArc: 'Previous arc: Training in {{location}}',
-				power: 'Power Level / Tech:',
-				training: 'After {{years}} years of intense training ({{degrees}}) and {{experience}} years of experience as {{role}}, the real Frontend journey begins!',
-				currentArc: 'CURRENT ARC',
-				trainingArc: 'TRAINING ARC',
-				previousStoryArc: 'PREVIOUS ARC',
-				techPower: 'TECH POWER',
-				focus: 'Current Focus',
-				education: 'Education',
-				experience: 'Experience',
-				arsenal: 'Arsenal',
-				primary: 'Primary:',
-				secondary: 'Secondary:',
-			},
-			books: {
-				edition: 'Edition',
-				prologue: 'Prologue',
-				biography: 'Author Profile',
-				projects: 'Projects',
-				tools: 'Tools',
-				origin: 'Origin',
-				currentResidence: 'Current residence',
-				education: 'Education',
-				experience: 'Experience',
-				currentFocus: 'Current focus:',
-				toolsOfTrade: 'The technical arsenal documented in these volumes includes mastery of the following languages and protocols:',
-				page: 'Page {{page}} of {{total}}',
-				fin: 'Fin',
-				previousPage: 'Previous page',
-				nextPage: 'Next page',
-			},
-			tcg: {
-				legendZone: 'Legend Zone',
-				championZone: 'Champion Zone',
-				battlefield: 'Active Field (Current Meta)',
-				baseUnits: 'Base: Units + Gears',
-				mainDeck: 'Main Deck',
-				runeDeck: 'Rune Deck',
-				baseRunes: 'Base: Runes',
-				trash: 'Trash',
-				primaryStack: 'Units · Primary Stack',
-				coreKnowledge: 'Gears · Core Knowledge',
-				primaryDescription: 'Primary Stack',
-				secondaryDescription: 'Core Knowledge',
-			},
 		},
 	},
 	pt: {
 		translation: {
+			site: {
+				nav: { projects: 'Projetos', skills: 'Skills', about: 'Sobre mim', contact: 'Contacto', resume: 'CV', openMenu: 'Abrir menu', closeMenu: 'Fechar menu' },
+				hero: { cta: 'Ver projetos' },
+				projects: { eyebrow: 'Trabalho', title: 'Projetos', intro: 'Coisas que construí no meu tempo livre, de plataformas full-stack a um pequeno jogo em Java.', featured: 'Projeto em destaque', demo: 'Ver demo', code: 'Código', screenshot: 'Captura de ecrã de {{name}}' },
+				skills: { eyebrow: 'Ferramentas', title: 'Skills' },
+				about: { eyebrow: 'Sobre mim', title: 'Um pouco sobre mim', journey: 'Percurso' },
+				contact: {
+					eyebrow: 'Contacto', title: 'Vamos falar', intro: 'Tens uma vaga, um projeto ou só uma pergunta? Envia-me uma mensagem e eu respondo.',
+					name: 'Nome', namePlaceholder: 'O teu nome', email: 'Email', emailPlaceholder: 'tu@exemplo.com', message: 'Mensagem', messagePlaceholder: 'Sobre o que queres falar?',
+					send: 'Enviar mensagem', sending: 'A enviar…', sent: 'Obrigado! Respondo em breve.', failed: 'Algo correu mal. Tenta outra vez ou envia-me um email.',
+					errors: { name: 'Diz-me o teu nome.', email: 'Introduz um email válido.', message: 'Escreve uma mensagem curta.' },
+				},
+				footer: { top: 'Voltar ao topo' },
+			},
 			language: 'Idioma',
-			languages: { en: 'EN', pt: 'PT' },
-			selector: {
-				title: 'Selecione o seu sistema',
-				subtitle: 'Escolha um mundo para explorar o meu percurso.',
-				tcg: { title: 'O Meu Deck', description: 'Interface de jogo de cartas holográfico.' },
-				gaming: { title: 'Biblioteca de Jogos', description: 'Navegação horizontal imersiva.' },
-				anime: { title: 'Guia de Episódios', description: 'O arco narrativo com estética japonesa.' },
-				books: { title: 'O Índice Literário', description: 'Crónicas de engenharia com design editorial.' },
-			},
-			switchWorld: 'Mudar de mundo',
-			gaming: {
-				online: 'Online',
-				profile: 'PERFIL DO JOGADOR',
-				loadout: 'Loadout e Skills',
-				primary: 'LOADOUT PRINCIPAL',
-				secondary: 'LOADOUT SECUNDÁRIO',
-				projects: 'Biblioteca de Jogos (Projetos)',
-				achievements: 'Conquistas e Troféus',
-				education: 'Grau académico concluído em {{year}} ({{years}} anos de grinding).',
-				experience: '{{years}} anos de XP como {{role}} na {{company}}.',
-			},
-			anime: {
-				previousArc: 'Arco anterior: O treino em {{location}}',
-				power: 'Power Level / Tech:',
-				training: 'Após {{years}} anos de treino intenso ({{degrees}}) e {{experience}} anos de experiência como {{role}}, começa a verdadeira jornada Frontend!',
-				currentArc: 'ARCO ATUAL',
-				trainingArc: 'ARCO DE TREINO',
-				previousStoryArc: 'ARCO ANTERIOR',
-				techPower: 'PODER TÉCNICO',
-				focus: 'Foco atual',
-				education: 'Formação',
-				experience: 'Experiência',
-				arsenal: 'Arsenal',
-				primary: 'Principal:',
-				secondary: 'Secundário:',
-			},
-			books: {
-				edition: 'Edição',
-				prologue: 'Prólogo',
-				biography: 'Ficha do Autor',
-				projects: 'Projetos',
-				tools: 'Ferramentas',
-				origin: 'Origem',
-				currentResidence: 'Residência atual',
-				education: 'Formação',
-				experience: 'Experiência',
-				currentFocus: 'Foco atual:',
-				toolsOfTrade: 'O arsenal técnico documentado nestes volumes inclui a mestria sobre as seguintes linguagens e protocolos:',
-				page: 'Página {{page}} de {{total}}',
-				fin: 'Fin',
-				previousPage: 'Página anterior',
-				nextPage: 'Página seguinte',
-			},
-			tcg: {
-				legendZone: 'Legend Zone',
-				championZone: 'Champion Zone',
-				battlefield: 'Active Field (Current Meta)',
-				baseUnits: 'Base: Units + Gears',
-				mainDeck: 'Main Deck',
-				runeDeck: 'Rune Deck',
-				baseRunes: 'Base: Runes',
-				trash: 'Trash',
-				primaryStack: 'Units · Primary Stack',
-				coreKnowledge: 'Gears · Core Knowledge',
-				primaryDescription: 'Primary Stack',
-				secondaryDescription: 'Core Knowledge',
-			},
 		},
 	},
 } as const;
 
+const LANGUAGE_KEY = 'portfolio-language';
+
+const initialLanguage = (): 'en' | 'pt' => {
+	const saved = typeof localStorage !== 'undefined' ? localStorage.getItem(LANGUAGE_KEY) : null;
+	if (saved === 'en' || saved === 'pt') return saved;
+	return typeof navigator !== 'undefined' && navigator.language.toLowerCase().startsWith('pt') ? 'pt' : 'en';
+};
+
+i18n.on('languageChanged', (lng) => {
+	document.documentElement.lang = lng;
+	try {
+		localStorage.setItem(LANGUAGE_KEY, lng);
+	} catch {
+		// storage can be unavailable (private mode); the choice just isn't remembered
+	}
+});
+
 i18n.use(initReactI18next).init({
 	resources,
-	lng: 'en',
+	lng: initialLanguage(),
 	fallbackLng: 'en',
 	interpolation: { escapeValue: false },
 });
