@@ -104,9 +104,9 @@ const en: SiteContent = {
 	stamps: [
 		{ title: 'Associate Reactive Developer', issuer: 'OutSystems' },
 		{ title: 'Full-Stack Programming Bootcamp', issuer: 'Code for All_', year: '2025' },
-		{ title: 'Software Architecture: Domain-Driven Design' },
-		{ title: 'Learning Docker' },
-		{ title: 'Docker: Your First Project' },
+		{ title: 'Software Architecture: Domain-Driven Design', issuer: 'LinkedIn Learning' },
+		{ title: 'Learning Docker', issuer: 'LinkedIn Learning' },
+		{ title: 'Docker: Your First Project', issuer: 'LinkedIn Learning' },
 	],
 };
 
@@ -168,9 +168,9 @@ const pt: SiteContent = {
 	stamps: [
 		{ title: 'Associate Reactive Developer', issuer: 'OutSystems' },
 		{ title: 'Full-Stack Programming Bootcamp', issuer: 'Code for All_', year: '2025' },
-		{ title: 'Software Architecture: Domain-Driven Design' },
-		{ title: 'Learning Docker' },
-		{ title: 'Docker: Your First Project' },
+		{ title: 'Software Architecture: Domain-Driven Design', issuer: 'LinkedIn Learning' },
+		{ title: 'Learning Docker', issuer: 'LinkedIn Learning' },
+		{ title: 'Docker: Your First Project', issuer: 'LinkedIn Learning' },
 	],
 };
 
