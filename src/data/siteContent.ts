@@ -92,9 +92,9 @@ const en: SiteContent = {
 		{ title: 'Games & anime', text: 'Card games, video games and a good story arc.' },
 	],
 	timeline: [
-		{ date: '2025', title: 'React Native Developer', place: 'Findmore Solutions', text: 'A React Native app integrated with Microsoft services: Dataverse, authentication and Power Apps.' },
-		{ date: '2020 – 2024', title: 'Low-code Developer', place: 'Deloitte · BrightStart', text: 'Traditional, Reactive and Mobile OutSystems apps across many domains, in Scrum teams.' },
-		{ date: '2025', title: 'Computer Science', place: 'ESTGV', text: 'Higher Technical Course in Web and Mobile Development, then a Bachelor’s degree. Five years, finished in 2025.' },
+		{ kind: 'work', date: '2025', title: 'React Native Developer', place: 'Findmore Solutions', text: 'A React Native app integrated with Microsoft services: Dataverse, authentication and Power Apps.' },
+		{ kind: 'work', date: '2020 – 2024', title: 'Low-code Developer', place: 'Deloitte · BrightStart', text: 'Traditional, Reactive and Mobile OutSystems apps across many domains, in Scrum teams.' },
+		{ kind: 'study', date: '2020 – 2025', title: 'Computer Science', place: 'ESTGV', text: 'Higher Technical Course (CTeSP) in Web and Mobile Development, then a Bachelor’s degree, studied alongside work. Finished in 2025.' },
 	],
 };
 
@@ -144,9 +144,9 @@ const pt: SiteContent = {
 		{ title: 'Jogos e anime', text: 'Jogos de cartas, videojogos e um bom arco narrativo.' },
 	],
 	timeline: [
-		{ date: '2025', title: 'React Native Developer', place: 'Findmore Solutions', text: 'Uma app React Native integrada com serviços Microsoft: Dataverse, autenticação e Power Apps.' },
-		{ date: '2020 – 2024', title: 'Low-code Developer', place: 'Deloitte · BrightStart', text: 'Apps OutSystems Traditional, Reactive e Mobile em vários domínios, em equipas Scrum.' },
-		{ date: '2025', title: 'Engenharia Informática', place: 'ESTGV', text: 'CTeSP em Desenvolvimento Web e Mobile, seguido de Licenciatura. Cinco anos, concluídos em 2025.' },
+		{ kind: 'work', date: '2025', title: 'React Native Developer', place: 'Findmore Solutions', text: 'Uma app React Native integrada com serviços Microsoft: Dataverse, autenticação e Power Apps.' },
+		{ kind: 'work', date: '2020 – 2024', title: 'Low-code Developer', place: 'Deloitte · BrightStart', text: 'Apps OutSystems Traditional, Reactive e Mobile em vários domínios, em equipas Scrum.' },
+		{ kind: 'study', date: '2020 – 2025', title: 'Engenharia Informática', place: 'ESTGV', text: 'CTeSP em Desenvolvimento Web e Mobile, seguido de Licenciatura, em paralelo com o trabalho. Concluído em 2025.' },
 	],
 };
 

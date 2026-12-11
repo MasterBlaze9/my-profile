@@ -1,9 +1,14 @@
-import { ArrowUpRight, Mic } from 'lucide-react';
+import { ArrowUpRight, Briefcase, GraduationCap, Mic } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 import { links } from '../../data/siteContent';
 import { Reveal } from '../ui/Reveal';
 import { Section } from '../ui/Section';
 import { useContent } from '../useContent';
+
+const lanes = [
+	{ kind: 'work', Icon: Briefcase },
+	{ kind: 'study', Icon: GraduationCap },
+] as const;
 
 export const About = () => {
 	const { t } = useTranslation();
@@ -39,8 +44,10 @@ export const About = () => {
 							<p key={paragraph}>{paragraph}</p>
 						))}
 					</div>
+				</Reveal>
 
-					<h3 className="eyebrow interests-title">{t('site.about.offDuty')}</h3>
+				<Reveal delay={120}>
+					<h3 className="eyebrow">{t('site.about.offDuty')}</h3>
 					<ul className="interests">
 						{interests.map((item) => (
 							<li key={item.title} className="card interest">
@@ -64,21 +71,33 @@ export const About = () => {
 					</a>
 				</Reveal>
 
-				<Reveal delay={120}>
-					<h3 className="eyebrow">{t('site.about.journey')}</h3>
-					<ol className="timeline">
-						{timeline.map((item) => (
-							<li key={item.title}>
-								<span aria-hidden className="timeline-dot" />
-								<p className="timeline-date">{item.date}</p>
-								<p className="timeline-title">{item.title}</p>
-								<p className="muted">{item.place}</p>
-								<p className="muted small timeline-text">{item.text}</p>
-							</li>
-						))}
-					</ol>
-				</Reveal>
 			</div>
+
+			<Reveal className="route">
+				<h3 className="eyebrow">{t('site.about.journey')}</h3>
+				<div className="route-lanes">
+					{lanes.map((lane) => (
+						<div key={lane.kind} className={`lane lane-${lane.kind}`}>
+							<p className="lane-title">
+								<lane.Icon size={18} aria-hidden /> {t(`site.about.${lane.kind}`)}
+							</p>
+							<ol className="timeline">
+								{timeline
+									.filter((item) => item.kind === lane.kind)
+									.map((item) => (
+										<li key={item.title}>
+											<span aria-hidden className="timeline-dot" />
+											<p className="timeline-date">{item.date}</p>
+											<p className="timeline-title">{item.title}</p>
+											<p className="muted">{item.place}</p>
+											<p className="muted small timeline-text">{item.text}</p>
+										</li>
+									))}
+							</ol>
+						</div>
+					))}
+				</div>
+			</Reveal>
 		</Section>
 	);
 };

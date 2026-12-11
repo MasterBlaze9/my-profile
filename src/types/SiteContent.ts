@@ -18,5 +18,5 @@ export interface SiteContent {
 	skills: { title: string; items: string[] }[];
 	about: string[];
 	interests: { title: string; text: string }[];
-	timeline: { date: string; title: string; place: string; text: string }[];
+	timeline: { kind: 'work' | 'study'; date: string; title: string; place: string; text: string }[];
 }
