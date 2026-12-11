@@ -54,7 +54,7 @@ const en: SiteContent = {
 		greeting: "Hi, I'm Rui.",
 		tagline: 'I build web & mobile apps.',
 		intro:
-			'Full stack developer at act digital in Lisbon, originally from Viseu. I went from a laboratory bench to software, and today I build React front ends, from design systems to micro-frontends.',
+			'Full stack developer in Lisbon, originally from Viseu. I went from a laboratory bench to software, and I build React and Java apps, from design systems to micro-frontends.',
 	},
 	projects: [
 		{
@@ -84,7 +84,7 @@ const en: SiteContent = {
 	],
 	about: [
 		"I'm Rui, from Viseu and now in Lisbon. My first job was in a laboratory, running analyses. In 2020 I changed course: I started studying web and mobile development and joined Deloitte as a developer, both at the same time.",
-		'Since then I have built OutSystems apps at Deloitte, a React Native app at Findmore, and today, at act digital, the front end of a financial crime platform, where I led the move to micro-frontends and built its design system. I care about clean, scalable code and interfaces everyone can use.',
+		'Since then I have built OutSystems apps at Deloitte, a React Native app at Findmore and, at act digital, the front end of a financial crime platform, where I led the move to micro-frontends and built its design system. I care about clean, scalable code and interfaces everyone can use.',
 	],
 	interests: [
 		{ title: 'Running', text: 'Clearing my head one kilometre at a time.' },
@@ -92,7 +92,7 @@ const en: SiteContent = {
 		{ title: 'Games & anime', text: 'Card games, video games and a good story arc.' },
 	],
 	timeline: [
-		{ kind: 'work', date: 'Apr 2026 – now', title: 'Full Stack Developer', place: 'act digital · Lisbon', text: 'Core features of a financial crime (FinCrime) platform. Led the move from a monolith to micro-frontends and built a design system and shared component library.' },
+		{ kind: 'work', date: 'Apr – Nov 2026', title: 'Frontend Developer', place: 'act digital · Lisbon', text: 'Core features of a financial crime (FinCrime) platform. Led the move from a monolith to micro-frontends and built a design system and shared component library.' },
 		{ kind: 'work', date: 'Feb – Jun 2025', title: 'React Native Developer', place: 'Findmore Solutions · Viseu', text: 'A React Native app integrated with Microsoft services: Dataverse, Entra ID authentication and Power Apps.' },
 		{ kind: 'work', date: '2020 – 2024', title: 'Developer', place: 'Deloitte Portugal · Viseu', text: 'Four years of OutSystems apps (Traditional, Reactive and Mobile) across many domains, in Scrum teams. Joined through the BrightStart programme, studying at the same time.' },
 		{ kind: 'work', date: '2017 – 2020', title: 'Laboratory Technician', place: 'Fresenius Kabi (Labesfal) · ALS Portugal', text: 'Where it started: laboratory analyses, before switching to software.' },
@@ -118,7 +118,7 @@ const pt: SiteContent = {
 		greeting: 'Olá, sou o Rui.',
 		tagline: 'Construo apps web e mobile.',
 		intro:
-			'Full stack developer na act digital, em Lisboa, natural de Viseu. Passei da bancada de laboratório para o software e hoje construo frontends em React, de design systems a micro-frontends.',
+			'Full stack developer em Lisboa, natural de Viseu. Passei da bancada de laboratório para o software e construo apps em React e Java, de design systems a micro-frontends.',
 	},
 	projects: [
 		{
@@ -148,7 +148,7 @@ const pt: SiteContent = {
 	],
 	about: [
 		'Sou o Rui, de Viseu e agora em Lisboa. O meu primeiro trabalho foi num laboratório, a fazer análises. Em 2020 mudei de rumo: comecei a estudar desenvolvimento web e mobile e entrei na Deloitte como developer, as duas coisas ao mesmo tempo.',
-		'Desde então desenvolvi apps OutSystems na Deloitte, uma app React Native na Findmore e hoje, na act digital, o frontend de uma plataforma de combate ao crime financeiro, onde liderei a passagem para micro-frontends e criei o design system. Gosto de código limpo e escalável e de interfaces que todos consigam usar.',
+		'Desde então desenvolvi apps OutSystems na Deloitte, uma app React Native na Findmore e, na act digital, o frontend de uma plataforma de combate ao crime financeiro, onde liderei a passagem para micro-frontends e criei o design system. Gosto de código limpo e escalável e de interfaces que todos consigam usar.',
 	],
 	interests: [
 		{ title: 'Corrida', text: 'Para arrumar as ideias, um quilómetro de cada vez.' },
@@ -156,7 +156,7 @@ const pt: SiteContent = {
 		{ title: 'Jogos e anime', text: 'Jogos de cartas, videojogos e um bom arco narrativo.' },
 	],
 	timeline: [
-		{ kind: 'work', date: 'abr 2026 – atual', title: 'Full Stack Developer', place: 'act digital · Lisboa', text: 'Funcionalidades centrais de uma plataforma de combate ao crime financeiro (FinCrime). Liderei a migração de monólito para micro-frontends e criei um design system e uma biblioteca de componentes partilhada.' },
+		{ kind: 'work', date: 'abr – nov 2026', title: 'Frontend Developer', place: 'act digital · Lisboa', text: 'Funcionalidades centrais de uma plataforma de combate ao crime financeiro (FinCrime). Liderei a migração de monólito para micro-frontends e criei um design system e uma biblioteca de componentes partilhada.' },
 		{ kind: 'work', date: 'fev – jun 2025', title: 'React Native Developer', place: 'Findmore Solutions · Viseu', text: 'Uma app React Native integrada com serviços Microsoft: Dataverse, autenticação Entra ID e Power Apps.' },
 		{ kind: 'work', date: '2020 – 2024', title: 'Developer', place: 'Deloitte Portugal · Viseu', text: 'Quatro anos de apps OutSystems (Traditional, Reactive e Mobile) em vários domínios, em equipas Scrum. Entrei pelo programa BrightStart, a estudar ao mesmo tempo.' },
 		{ kind: 'work', date: '2017 – 2020', title: 'Técnico de Laboratório', place: 'Fresenius Kabi (Labesfal) · ALS Portugal', text: 'Onde tudo começou: análises laboratoriais, antes de mudar para o software.' },
